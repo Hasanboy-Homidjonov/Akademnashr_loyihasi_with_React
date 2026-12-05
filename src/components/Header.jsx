@@ -1,6 +1,8 @@
+import Navbar from "./Navbar"
 function Header() {
   return (
     <>
+    <Navbar></Navbar>
       <div className="header">
         <div className="container header-section">
           <div className="text">

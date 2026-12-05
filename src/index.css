@@ -49,6 +49,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  cursor: pointer;
 }
 .navbar ul{
   display: flex;
@@ -259,6 +260,7 @@ button:hover{
   justify-content: center;
   align-items: center;
   gap: 15px;
+  cursor: pointer;
   h3{
     font-family: 'Times New Roman', Times, serif;
     font-weight: 600;
